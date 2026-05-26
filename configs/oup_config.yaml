@@ -1,0 +1,36 @@
+model_type: oup 
+seed: 42
+train_data_dir: data/oup/train
+test_data_dir: data/oup/test
+dim: 2      
+n_obs: 3    
+n_timesteps: 25
+n_trajectories: 100
+var: 0.1
+T: 5.0
+y0: 10.0
+theta1_min: 0.0
+theta1_max: 2.0
+theta2_min: -2.0
+theta2_max: 2.0
+n_train: 10000
+n_test: 100
+misspec:
+  var_contam: 0.5  
+  theta_contam: [-0.5, 1.0]
+contamination_levels: [0.0, 0.1, 0.2, 0.3, 0.5]
+use_summary_stats: true  
+embedding_type: identity
+data_dir: ${train_data_dir}  
+output_dir: results/models/oup
+models_dir: ${output_dir}    
+lr: 5e-4
+batch_size: 256
+max_epochs: 10000
+stop_after_epochs: 20
+device: cuda
+n_eval: 100
+n_samples: 2000
+use_tta: true         
+use_ncpp_tta: false  
+use_npe_pfn: true   

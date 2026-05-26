@@ -1,0 +1,31 @@
+model_type: cryo_em
+sim_config_path: ./configs/cyro_em_sim_config.json
+n_obs: 100 
+dim: 1     
+n_train: 15000
+n_test: 100
+seed: 42
+train_data_dir: data/cryo_em/train
+test_data_dir: data/cryo_em/test
+misspec_scenarios:
+  - type: none
+    levels: [0.0]
+  - type: contamination
+    levels: [0.1, 0.2, 0.3, 0.4, 0.5]
+data_dir: ${train_data_dir} 
+output_dir: results/models/cryo_em  
+models_dir: ${output_dir}  
+use_summary_stats: true
+embedding_type: none 
+method: npe
+lr: 5e-4
+batch_size: 256
+max_epochs: 500
+stop_after_epochs: 20
+device: cuda
+n_eval: 100 
+n_samples: 2000
+rff_dim: 1024
+use_tta: true         
+use_ncpp_tta: false   
+use_npe_pfn: false    

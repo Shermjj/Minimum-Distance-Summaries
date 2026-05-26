@@ -1,0 +1,41 @@
+model_type: gaussian 
+seed: 42
+train_data_dir: data/gaussian_linear/train
+test_data_dir: data/gaussian_linear/test
+dim: 2          
+n_obs: 100      
+prior_loc: 0.0
+prior_scale: 1.0
+sigma: 1.0
+n_train: 50000
+n_test: 500
+misspec_scenarios:
+  - type: contamination
+    levels: [0.0, 0.1, 0.2, 0.3, 0.5]  
+
+  - type: contamination_shift
+    levels: [1.0, 2.0, 3.0, 4.0, 5.0]
+    fixed_epsilon: 0.2
+
+  - type: prior_location
+    levels: [1.0, 2.0, 5.0]       
+
+  - type: likelihood_scale
+    levels: [2.0, 5.0, 10.0]      
+
+data_dir: ${train_data_dir}  
+output_dir: results/models/gaussian_linear   
+models_dir: ${output_dir}    
+embedding_type: fc
+embedding_dim: ${dim}
+use_summary_stats: false 
+lr: 5e-4
+batch_size: 256
+max_epochs: 10000
+stop_after_epochs: 20
+device: cuda
+n_eval: 100
+n_samples: 2000
+use_tta: true         
+use_ncpp_tta: true    
+use_npe_pfn: true     

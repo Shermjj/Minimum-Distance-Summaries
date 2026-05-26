@@ -1,0 +1,11 @@
+{
+    "N_PIXELS": 32,
+    "PIXEL_SIZE": 4.0,
+    "SIGMA": [3.0, 4.0],
+    "MODEL_FILE": "./test_time_sbi/external/cryoSBI/tests/models/hsp90_models.pt",
+    "SHIFT": 2.0,
+    "DEFOCUS": [1.8, 2.2],
+    "SNR": [0.5, 1.0],
+    "AMP": 0.1,
+    "B_FACTOR": [1.0, 5.0]
+}

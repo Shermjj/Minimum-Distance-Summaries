@@ -1,0 +1,92 @@
+### icml2026.mplstyle
+# -----------------------
+# Typography
+# -----------------------
+font.family: serif
+font.serif: Times New Roman, Times, TeX Gyre Termes, Nimbus Roman, DejaVu Serif
+font.size: 8
+axes.unicode_minus: False
+
+# Mathtext (no-LaTeX mode): closer to typical LaTeX defaults
+mathtext.fontset: cm
+axes.formatter.use_mathtext: True
+
+# -----------------------
+# Figure sizing / layout
+# -----------------------
+# Default to single-column figures (ICML column width ≈ 3.25in)
+figure.figsize: 3.25, 2.0
+figure.dpi: 100
+figure.constrained_layout.use: True
+
+# Tight, consistent exports for LaTeX inclusion
+savefig.format: pdf
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+
+# Embed fonts nicely in vector outputs
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+
+# -----------------------
+# Axes styling
+# -----------------------
+axes.linewidth: 0.8
+axes.labelsize: 8
+axes.titlesize: 8
+axes.labelpad: 2.0
+axes.titlepad: 3.0
+axes.axisbelow: True
+
+# “Clean” look: no top/right spines
+axes.spines.top: False
+axes.spines.right: False
+
+# Grid off by default (enable per-plot if you want)
+axes.grid: False
+
+# -----------------------
+# Ticks
+# -----------------------
+xtick.direction: out
+ytick.direction: out
+xtick.top: False
+ytick.right: False
+
+xtick.labelsize: 7
+ytick.labelsize: 7
+
+xtick.major.size: 3
+ytick.major.size: 3
+xtick.minor.size: 1.5
+ytick.minor.size: 1.5
+
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.minor.width: 0.6
+ytick.minor.width: 0.6
+
+xtick.major.pad: 2
+ytick.major.pad: 2
+
+# -----------------------
+# Lines / markers
+# -----------------------
+lines.linewidth: 1.2
+lines.markersize: 4
+lines.markeredgewidth: 0.0
+patch.linewidth: 0.8
+errorbar.capsize: 2
+
+# -----------------------
+# Legend
+# -----------------------
+legend.fontsize: 7
+legend.frameon: False
+legend.fancybox: False
+legend.handlelength: 1.2
+legend.handletextpad: 0.4
+legend.borderaxespad: 0.3
+legend.columnspacing: 0.8
